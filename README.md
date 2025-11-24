@@ -77,15 +77,4 @@ jupyter notebook
 - `sampling.py` — other sampling strategies/helpers.
 - `Classification_3d.ipynb` — interactive analysis and model experiments.
 
-## How you can help or contribute
 
-- If you want, I can:
-  - generate a `requirements.txt` (I recommend this as a next change),
-  - add CLI flags to `FPS_sampling.py` and `sampling.py`,
-  - create a small test harness to validate sampling output.
-
-If you'd like any of the above, tell me which and I'll implement them.
-
----
-
-Last updated: 2025-11-24
